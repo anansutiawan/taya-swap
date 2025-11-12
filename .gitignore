@@ -1,0 +1,33 @@
+# Foundry
+out/
+cache/
+broadcast/
+# Don't ignore source contracts
+!contracts/**/*.sol
+!script/**/*.sol
+!src/**/*.sol
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
+
+# Build artifacts
+artifacts/
+typechain/
